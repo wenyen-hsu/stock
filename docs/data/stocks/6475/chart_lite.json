@@ -1,0 +1,79 @@
+{
+  "daily": [
+    {
+      "avg_price": 42.42,
+      "close": 44.45,
+      "date": "2026-12-04",
+      "dealer_net_lot": 0.0,
+      "dividend_yield": null,
+      "foreign_net_lot": 0.0,
+      "pb_ratio": null,
+      "pe_ratio": null,
+      "trust_net_lot": 0.0,
+      "volume_lot": 287.7
+    },
+    {
+      "avg_price": 45.05,
+      "close": 44.15,
+      "date": "2026-12-03",
+      "dealer_net_lot": 0.0,
+      "dividend_yield": null,
+      "foreign_net_lot": 0.0,
+      "pb_ratio": null,
+      "pe_ratio": null,
+      "trust_net_lot": 0.0,
+      "volume_lot": 451.81
+    },
+    {
+      "avg_price": 53.17,
+      "close": 52.3,
+      "date": "2026-12-01",
+      "dealer_net_lot": 0.0,
+      "dividend_yield": null,
+      "foreign_net_lot": 0.0,
+      "pb_ratio": null,
+      "pe_ratio": null,
+      "trust_net_lot": 0.0,
+      "volume_lot": 708.38
+    }
+  ],
+  "margin": [],
+  "revenues": [
+    {
+      "cumulative_revenue_million": 71.9,
+      "cumulative_yoy_pct": null,
+      "last_year_cumulative_revenue_million": null,
+      "last_year_revenue_million": null,
+      "mom_pct": null,
+      "prev_month_revenue_million": null,
+      "revenue_million": 71.9,
+      "revenue_month": "2026-10",
+      "source": "finmind",
+      "yoy_pct": null
+    }
+  ],
+  "rows": [
+    {
+      "close": 52.3,
+      "date": "2026-12-01",
+      "high": 63.1,
+      "low": 45.4,
+      "open": null
+    },
+    {
+      "close": 44.15,
+      "date": "2026-12-03",
+      "high": 49.2,
+      "low": 41.35,
+      "open": null
+    },
+    {
+      "close": 44.45,
+      "date": "2026-12-04",
+      "high": 46.2,
+      "low": 39.0,
+      "open": null
+    }
+  ],
+  "stock_id": "6475"
+}

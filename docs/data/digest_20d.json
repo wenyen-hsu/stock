@@ -1,0 +1,371 @@
+{
+  "days": 20,
+  "new_entrants": {
+    "big_holder_increase": [
+      {
+        "name": "世芯-KY",
+        "rank_no": 19,
+        "score": 88.83,
+        "stock_id": "3661"
+      },
+      {
+        "name": "鈊象",
+        "rank_no": 20,
+        "score": 79.55,
+        "stock_id": "3293"
+      }
+    ],
+    "momentum_inst_buy": [
+      {
+        "name": "零壹",
+        "rank_no": 2,
+        "score": 78.86,
+        "stock_id": "3029"
+      },
+      {
+        "name": "瑞祺電通",
+        "rank_no": 5,
+        "score": 83.17,
+        "stock_id": "6416"
+      },
+      {
+        "name": "仁大資訊",
+        "rank_no": 7,
+        "score": 56.0,
+        "stock_id": "7767"
+      },
+      {
+        "name": "宏碁資訊",
+        "rank_no": 9,
+        "score": 58.4,
+        "stock_id": "6811"
+      },
+      {
+        "name": "普鴻",
+        "rank_no": 10,
+        "score": 46.4,
+        "stock_id": "6590"
+      },
+      {
+        "name": "長榮",
+        "rank_no": 11,
+        "score": 72.07,
+        "stock_id": "2603"
+      },
+      {
+        "name": "華固",
+        "rank_no": 13,
+        "score": 79.79,
+        "stock_id": "2548"
+      },
+      {
+        "name": "聚陽",
+        "rank_no": 14,
+        "score": 85.72,
+        "stock_id": "1477"
+      },
+      {
+        "name": "聯華",
+        "rank_no": 18,
+        "score": 67.39,
+        "stock_id": "1229"
+      },
+      {
+        "name": "宏全",
+        "rank_no": 20,
+        "score": 57.75,
+        "stock_id": "9939"
+      }
+    ],
+    "multifactor_score": [
+      {
+        "name": "世芯-KY",
+        "rank_no": 5,
+        "score": 88.83,
+        "stock_id": "3661"
+      },
+      {
+        "name": "新漢",
+        "rank_no": 8,
+        "score": 85.28,
+        "stock_id": "8234"
+      },
+      {
+        "name": "瑞祺電通",
+        "rank_no": 10,
+        "score": 83.17,
+        "stock_id": "6416"
+      },
+      {
+        "name": "華固",
+        "rank_no": 13,
+        "score": 79.79,
+        "stock_id": "2548"
+      },
+      {
+        "name": "零壹",
+        "rank_no": 16,
+        "score": 78.86,
+        "stock_id": "3029"
+      },
+      {
+        "name": "耕興",
+        "rank_no": 17,
+        "score": 77.85,
+        "stock_id": "6146"
+      }
+    ]
+  },
+  "ranking_labels": {
+    "big_holder_increase": "大戶增持 + 法人買超",
+    "momentum_inst_buy": "動能 + 法人買超",
+    "multifactor_score": "多因子綜合分"
+  },
+  "signals": {
+    "big_holder": [
+      {
+        "name": "大銀微系統",
+        "stock_id": "4576",
+        "value": 0.99
+      },
+      {
+        "name": "中鼎",
+        "stock_id": "9933",
+        "value": 0.71
+      },
+      {
+        "name": "世芯-KY",
+        "stock_id": "3661",
+        "value": 1.36
+      },
+      {
+        "name": "天品",
+        "stock_id": "6199",
+        "value": 0.97
+      },
+      {
+        "name": "信邦",
+        "stock_id": "3023",
+        "value": 0.46
+      },
+      {
+        "name": "視陽",
+        "stock_id": "6782",
+        "value": 0.3
+      },
+      {
+        "name": "鈊象",
+        "stock_id": "3293",
+        "value": 1.33
+      },
+      {
+        "name": "創意",
+        "stock_id": "3443",
+        "value": 1.51
+      },
+      {
+        "name": "騰雲",
+        "stock_id": "6870",
+        "value": 7.23
+      },
+      {
+        "name": "寬魚國際",
+        "stock_id": "6101",
+        "value": 0.93
+      }
+    ],
+    "branch_streak": [
+      {
+        "broker": "台灣摩根士丹利",
+        "name": "大銀微系統",
+        "stock_id": "4576",
+        "value": 14
+      },
+      {
+        "broker": "摩根大通",
+        "name": "潤弘",
+        "stock_id": "2597",
+        "value": 20
+      },
+      {
+        "broker": "美商高盛",
+        "name": "復盛應用",
+        "stock_id": "6670",
+        "value": 9
+      },
+      {
+        "broker": "台灣摩根士丹利",
+        "name": "中鼎",
+        "stock_id": "9933",
+        "value": 20
+      },
+      {
+        "broker": "美商高盛",
+        "name": "世芯-KY",
+        "stock_id": "3661",
+        "value": 20
+      },
+      {
+        "broker": "凱基-站前",
+        "name": "天品",
+        "stock_id": "6199",
+        "value": 20
+      },
+      {
+        "broker": "美商高盛",
+        "name": "瑞祺電通",
+        "stock_id": "6416",
+        "value": 11
+      },
+      {
+        "broker": "美商高盛",
+        "name": "華固",
+        "stock_id": "2548",
+        "value": 20
+      },
+      {
+        "broker": "台灣摩根士丹利",
+        "name": "興富發",
+        "stock_id": "2542",
+        "value": 6
+      },
+      {
+        "broker": "台灣摩根士丹利",
+        "name": "零壹",
+        "stock_id": "3029",
+        "value": 11
+      }
+    ],
+    "day_trader": [
+      {
+        "broker": "凱基-台北",
+        "name": "訊連",
+        "stock_id": "5203"
+      },
+      {
+        "broker": "凱基-台北",
+        "name": "中磊",
+        "stock_id": "5388"
+      },
+      {
+        "broker": "凱基-台北",
+        "name": "坤悅",
+        "stock_id": "5206"
+      },
+      {
+        "broker": "凱基-台北",
+        "name": "仁大資訊",
+        "stock_id": "7767"
+      }
+    ],
+    "margin_down": [
+      {
+        "name": "天品",
+        "stock_id": "6199",
+        "value": -2
+      },
+      {
+        "name": "榮運",
+        "stock_id": "2607",
+        "value": -2
+      },
+      {
+        "name": "達發",
+        "stock_id": "6526",
+        "value": -3
+      },
+      {
+        "name": "創意",
+        "stock_id": "3443",
+        "value": -2
+      },
+      {
+        "name": "遠雄",
+        "stock_id": "5522",
+        "value": -2
+      },
+      {
+        "name": "研華",
+        "stock_id": "2395",
+        "value": -3
+      },
+      {
+        "name": "櫻花建",
+        "stock_id": "2539",
+        "value": -2
+      },
+      {
+        "name": "晶碩",
+        "stock_id": "6491",
+        "value": -2
+      },
+      {
+        "name": "訊達",
+        "stock_id": "6140",
+        "value": -2
+      },
+      {
+        "name": "立益物流",
+        "stock_id": "1443",
+        "value": -5
+      }
+    ],
+    "margin_up": [
+      {
+        "name": "世芯-KY",
+        "stock_id": "3661",
+        "value": 3
+      },
+      {
+        "name": "興富發",
+        "stock_id": "2542",
+        "value": 2
+      },
+      {
+        "name": "耕興",
+        "stock_id": "6146",
+        "value": 2
+      },
+      {
+        "name": "盟立",
+        "stock_id": "2464",
+        "value": 3
+      },
+      {
+        "name": "大統益",
+        "stock_id": "1232",
+        "value": 2
+      },
+      {
+        "name": "長榮",
+        "stock_id": "2603",
+        "value": 2
+      },
+      {
+        "name": "訊連",
+        "stock_id": "5203",
+        "value": 3
+      },
+      {
+        "name": "鼎固-KY",
+        "stock_id": "2923",
+        "value": 3
+      },
+      {
+        "name": "競國",
+        "stock_id": "6108",
+        "value": 2
+      },
+      {
+        "name": "博大",
+        "stock_id": "8109",
+        "value": 2
+      }
+    ]
+  },
+  "snapshot_dates": [
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "state": "ready"
+}

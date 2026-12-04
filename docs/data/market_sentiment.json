@@ -1,0 +1,24 @@
+{
+  "label": "中性",
+  "latest_close": 40963.46,
+  "latest_date": "2026-12-04",
+  "ma20": 40584.64,
+  "ma5": 41383.63,
+  "ma60": 44724.02,
+  "parts": {
+    "dealer_hedge": -1.29,
+    "foreign_futures": -17.42,
+    "futures_trade": 3.45,
+    "index_trend": 5.0,
+    "market_margin": 0.0,
+    "trust_futures": 5.63
+  },
+  "reasons": [
+    "指數站上 MA20",
+    "外資期貨淨部位偏空",
+    "外資近 5 日期貨交易偏多"
+  ],
+  "risk_multiplier": 0.95,
+  "score": 45.37,
+  "updated_at": "2026-12-04 23:44:42"
+}
