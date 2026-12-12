@@ -1,0 +1,87 @@
+{
+  "branch_coverage_by_days": {
+    "20": {
+      "branch_covered": 628,
+      "rows": [
+        {
+          "attempted": 223,
+          "empty_count": 0,
+          "failed_count": 0,
+          "market": "TPEX",
+          "no_branch": 708,
+          "not_attempted": 708,
+          "remaining": 708,
+          "stocks_with_branch": 223,
+          "total_stocks": 931
+        },
+        {
+          "attempted": 405,
+          "empty_count": 0,
+          "failed_count": 0,
+          "market": "TWSE",
+          "no_branch": 713,
+          "not_attempted": 713,
+          "remaining": 713,
+          "stocks_with_branch": 405,
+          "total_stocks": 1118
+        }
+      ]
+    },
+    "5": {
+      "branch_covered": 0,
+      "rows": [
+        {
+          "attempted": 0,
+          "empty_count": 0,
+          "failed_count": 0,
+          "market": "TPEX",
+          "no_branch": 931,
+          "not_attempted": 931,
+          "remaining": 931,
+          "stocks_with_branch": 0,
+          "total_stocks": 931
+        },
+        {
+          "attempted": 0,
+          "empty_count": 0,
+          "failed_count": 0,
+          "market": "TWSE",
+          "no_branch": 1118,
+          "not_attempted": 1118,
+          "remaining": 1118,
+          "stocks_with_branch": 0,
+          "total_stocks": 1118
+        }
+      ]
+    }
+  },
+  "branch_covered": 628,
+  "days": [
+    5,
+    20
+  ],
+  "esb_count": 389,
+  "exported_at": "2026-12-12 09:12:40",
+  "include_all_details": false,
+  "latest_date": "2026-12-11",
+  "missing_details": [],
+  "search_market_counts": {
+    "ESB": 380,
+    "TPEX": 898,
+    "TWSE": 1089
+  },
+  "static_search_count_by_days": {
+    "20": 2367,
+    "5": 2367
+  },
+  "static_stock_count": 912,
+  "stock_count": 2049,
+  "tpex_count": 931,
+  "twse_count": 1118,
+  "watchlist": [
+    "2376",
+    "2382",
+    "2324",
+    "6196"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "clusters": [
+    {
+      "name": "其他電子業",
+      "peers": [
+        {
+          "chg_1d_pct": 9.9,
+          "multifactor_score": 76.36,
+          "name": "微端",
+          "stock_id": "3285"
+        },
+        {
+          "chg_1d_pct": -1.23,
+          "multifactor_score": 69.97,
+          "name": "可成",
+          "stock_id": "2474"
+        },
+        {
+          "chg_1d_pct": -2.88,
+          "multifactor_score": 68.36,
+          "name": "耕興",
+          "stock_id": "6146"
+        },
+        {
+          "chg_1d_pct": -5.71,
+          "multifactor_score": 63.74,
+          "name": "勤凱",
+          "stock_id": "4760"
+        },
+        {
+          "chg_1d_pct": -4.49,
+          "multifactor_score": 55.31,
+          "name": "矽科宏晟",
+          "stock_id": "6725"
+        },
+        {
+          "chg_1d_pct": 0.68,
+          "multifactor_score": 54.76,
+          "name": "銳澤",
+          "stock_id": "7703"
+        },
+        {
+          "chg_1d_pct": -3.33,
+          "multifactor_score": 52.06,
+          "name": "騏億鑫",
+          "stock_id": "7848"
+        },
+        {
+          "chg_1d_pct": -1.93,
+          "multifactor_score": 51.17,
+          "name": "三聯",
+          "stock_id": "5493"
+        }
+      ],
+      "spike_members": [
+        {
+          "chg_1d_pct": 9.46,
+          "foreign_net_lot": 823.19,
+          "industry": "其他電子業",
+          "latest_volume_lot": 3892.84,
+          "multifactor_score": 86.66,
+          "name": "安普新",
+          "stock_id": "6743",
+          "sub_industry": "",
+          "trust_net_lot": -2.2,
+          "volume_ratio_1d": 3.57
+        },
+        {
+          "chg_1d_pct": 2.0,
+          "foreign_net_lot": -191.05,
+          "industry": "其他電子業",
+          "latest_volume_lot": 44961.83,
+          "multifactor_score": 32.83,
+          "name": "所羅門",
+          "stock_id": "2359",
+          "sub_industry": "",
+          "trust_net_lot": 0.0,
+          "volume_ratio_1d": 3.5
+        }
+      ]
+    }
+  ],
+  "days": 5,
+  "prev_date": "2026-12-10",
+  "state": "ready",
+  "strong_sectors": [],
+  "trade_date": "2026-12-11",
+  "volume_spikes": [
+    {
+      "chg_1d_pct": 7.6,
+      "foreign_net_lot": -1044.58,
+      "industry": "半導體業",
+      "latest_volume_lot": 6997.0,
+      "multifactor_score": -17.94,
+      "name": "品安",
+      "stock_id": "8088",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 4.53
+    },
+    {
+      "chg_1d_pct": 9.87,
+      "foreign_net_lot": -827.76,
+      "industry": "通信網路業",
+      "latest_volume_lot": 11728.0,
+      "multifactor_score": 30.84,
+      "name": "其陽",
+      "stock_id": "3564",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.86
+    },
+    {
+      "chg_1d_pct": 9.46,
+      "foreign_net_lot": 823.19,
+      "industry": "其他電子業",
+      "latest_volume_lot": 3892.84,
+      "multifactor_score": 86.66,
+      "name": "安普新",
+      "stock_id": "6743",
+      "sub_industry": "",
+      "trust_net_lot": -2.2,
+      "volume_ratio_1d": 3.57
+    },
+    {
+      "chg_1d_pct": 2.0,
+      "foreign_net_lot": -191.05,
+      "industry": "其他電子業",
+      "latest_volume_lot": 44961.83,
+      "multifactor_score": 32.83,
+      "name": "所羅門",
+      "stock_id": "2359",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.5
+    },
+    {
+      "chg_1d_pct": 8.63,
+      "foreign_net_lot": 90.59,
+      "industry": "電機機械",
+      "latest_volume_lot": 5333.0,
+      "multifactor_score": 56.26,
+      "name": "易發",
+      "stock_id": "6425",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.32
+    },
+    {
+      "chg_1d_pct": 2.43,
+      "foreign_net_lot": 477.4,
+      "industry": "其他業",
+      "latest_volume_lot": 12993.0,
+      "multifactor_score": 86.19,
+      "name": "大甲",
+      "stock_id": "2221",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.27
+    }
+  ],
+  "weak_sectors": [
+    {
+      "avg_chg_1d_pct": -9.89,
+      "avg_multifactor": -9.07,
+      "industry": "通信網路業",
+      "inst_net_lot": -952,
+      "is_sub": true,
+      "member_count": 4,
+      "name": "光通訊",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -9.64,
+      "avg_multifactor": -3.69,
+      "industry": "電子零組件業",
+      "inst_net_lot": -11325,
+      "is_sub": true,
+      "member_count": 5,
+      "name": "被動元件",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -9.59,
+      "avg_multifactor": -6.63,
+      "industry": "光電業",
+      "inst_net_lot": -1049,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "光學鏡頭",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -9.32,
+      "avg_multifactor": -2.6,
+      "industry": "電子零組件業",
+      "inst_net_lot": 901,
+      "is_sub": true,
+      "member_count": 10,
+      "name": "PCB",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -8.64,
+      "avg_multifactor": -20.98,
+      "industry": "半導體業",
+      "inst_net_lot": -513,
+      "is_sub": true,
+      "member_count": 4,
+      "name": "半導體設備",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -8.29,
+      "avg_multifactor": 28.73,
+      "industry": "半導體業",
+      "inst_net_lot": 407,
+      "is_sub": true,
+      "member_count": 4,
+      "name": "矽智財",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -7.62,
+      "avg_multifactor": 1.95,
+      "industry": "半導體業",
+      "inst_net_lot": -4019,
+      "is_sub": true,
+      "member_count": 4,
+      "name": "封測",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -7.6,
+      "avg_multifactor": -0.02,
+      "industry": "電腦及週邊設備業",
+      "inst_net_lot": -2596,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "電源供應器",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    }
+  ]
+}
