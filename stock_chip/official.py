@@ -891,6 +891,13 @@ def clear_fetch_failure(conn: sqlite3.Connection, source: str, target_date: str)
     )
 
 
+def clear_fetch_failures_for_source(conn: sqlite3.Connection, source: str) -> None:
+    """快照型來源（當沖統計、處置股、漲停排隊）只抓「現在這份」，
+    成功就清掉該來源所有日期。只清當天的話，前一日 525 會讓健檢永遠紅著
+    （2026-12-15 TPEx 漲停排隊就是這樣）。行情按日抓，仍用 clear_fetch_failure。"""
+    conn.execute("DELETE FROM fetch_failures WHERE source = ?", (source,))
+
+
 def unresolved_fetch_failures(conn: sqlite3.Connection) -> list[dict[str, str]]:
     rows = conn.execute(
         "SELECT source, target_date, error, updated_at FROM fetch_failures"
