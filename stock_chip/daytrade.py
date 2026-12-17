@@ -10,7 +10,7 @@ from typing import Any
 import requests
 
 from stock_chip.official import (
-    clear_fetch_failure,
+    clear_fetch_failures_for_source,
     connect_db,
     record_fetch_failure,
 )
@@ -271,7 +271,7 @@ def run_daytrade(db_path: Path, date: dt.date | None = None) -> None:
         try:
             rows = fetch_twse_day_trade(target)
             upsert(conn, "day_trade_stats", rows, ["date", "stock_id"])
-            clear_fetch_failure(conn, "daytrade_stats", iso)
+            clear_fetch_failures_for_source(conn, "daytrade_stats")
             summary.append(f"當沖統計 {len(rows)} 檔")
         except Exception as exc:
             print(f"[daytrade] TWSE 當沖統計抓取失敗：{exc}")
@@ -286,12 +286,12 @@ def run_daytrade(db_path: Path, date: dt.date | None = None) -> None:
         if disposal_failures:
             record_fetch_failure(conn, "daytrade_disposal", iso, "；".join(disposal_failures))
         else:
-            clear_fetch_failure(conn, "daytrade_disposal", iso)
+            clear_fetch_failures_for_source(conn, "daytrade_disposal")
 
         try:
             ceiling = fetch_tpex_ceiling()
             upsert(conn, "ceiling_queue", ceiling, ["date", "stock_id"])
-            clear_fetch_failure(conn, "daytrade_ceiling", iso)
+            clear_fetch_failures_for_source(conn, "daytrade_ceiling")
             summary.append(f"漲停排隊 {len(ceiling)} 檔")
         except Exception as exc:
             print(f"[daytrade] TPEx 漲停排隊抓取失敗：{exc}")

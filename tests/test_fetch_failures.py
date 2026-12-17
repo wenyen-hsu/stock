@@ -15,6 +15,7 @@ import pytest
 from stock_chip import health
 from stock_chip.official import (
     clear_fetch_failure,
+    clear_fetch_failures_for_source,
     init_schema,
     record_fetch_failure,
     unresolved_fetch_failures,
@@ -90,6 +91,19 @@ def test_health_recovers_after_a_successful_retry(conn):
     record_fetch_failure(conn, "official", "2026-08-18", "Read timed out")
     assert health.check_fetch_failures(conn)["status"] == "fail"
     clear_fetch_failure(conn, "official", "2026-08-18")
+    assert health.check_fetch_failures(conn)["status"] == "ok"
+
+
+def test_snapshot_source_success_clears_prior_days(conn):
+    """漲停排隊只抓當下快照。12/15 TPEx 525 後，12/16 抓成功若只清當天，
+    12/15 那筆會讓健檢一直開著 Issue #28。"""
+    record_fetch_failure(conn, "daytrade_ceiling", "2026-12-15", "525 Server Error")
+    record_fetch_failure(conn, "official", "2026-12-15", "行情逾時")
+    clear_fetch_failures_for_source(conn, "daytrade_ceiling")
+    rows = unresolved_fetch_failures(conn)
+    assert [r["source"] for r in rows] == ["official"]
+    assert health.check_fetch_failures(conn)["status"] == "fail"
+    clear_fetch_failure(conn, "official", "2026-12-15")
     assert health.check_fetch_failures(conn)["status"] == "ok"
 
 
