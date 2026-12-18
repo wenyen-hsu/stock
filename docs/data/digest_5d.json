@@ -1,0 +1,349 @@
+{
+  "days": 5,
+  "new_entrants": {
+    "big_holder_increase": [
+      {
+        "name": "零壹",
+        "rank_no": 2,
+        "score": 59.12,
+        "stock_id": "3029"
+      },
+      {
+        "name": "立隆電",
+        "rank_no": 7,
+        "score": 27.19,
+        "stock_id": "2472"
+      },
+      {
+        "name": "緯致",
+        "rank_no": 8,
+        "score": 54.16,
+        "stock_id": "4953"
+      },
+      {
+        "name": "友通",
+        "rank_no": 20,
+        "score": 84.69,
+        "stock_id": "2397"
+      }
+    ],
+    "momentum_inst_buy": [
+      {
+        "name": "盟立",
+        "rank_no": 2,
+        "score": 91.45,
+        "stock_id": "2464"
+      },
+      {
+        "name": "文曄",
+        "rank_no": 4,
+        "score": 55.86,
+        "stock_id": "3036"
+      },
+      {
+        "name": "全球傳動",
+        "rank_no": 5,
+        "score": 83.81,
+        "stock_id": "4540"
+      },
+      {
+        "name": "廣積",
+        "rank_no": 6,
+        "score": 96.35,
+        "stock_id": "8050"
+      },
+      {
+        "name": "上銀",
+        "rank_no": 7,
+        "score": 87.81,
+        "stock_id": "2049"
+      },
+      {
+        "name": "虹堡",
+        "rank_no": 8,
+        "score": 79.95,
+        "stock_id": "5258"
+      },
+      {
+        "name": "大銀微系統",
+        "rank_no": 9,
+        "score": 82.54,
+        "stock_id": "4576"
+      },
+      {
+        "name": "新漢",
+        "rank_no": 11,
+        "score": 45.66,
+        "stock_id": "8234"
+      },
+      {
+        "name": "時碩工業",
+        "rank_no": 12,
+        "score": 86.25,
+        "stock_id": "4566"
+      },
+      {
+        "name": "東台",
+        "rank_no": 14,
+        "score": 40.77,
+        "stock_id": "4526"
+      },
+      {
+        "name": "瀧澤科",
+        "rank_no": 15,
+        "score": 74.62,
+        "stock_id": "6609"
+      },
+      {
+        "name": "艾訊",
+        "rank_no": 17,
+        "score": 74.29,
+        "stock_id": "3088"
+      },
+      {
+        "name": "飛捷",
+        "rank_no": 18,
+        "score": 68.67,
+        "stock_id": "6206"
+      },
+      {
+        "name": "麗臺",
+        "rank_no": 19,
+        "score": 64.03,
+        "stock_id": "2465"
+      },
+      {
+        "name": "直得",
+        "rank_no": 20,
+        "score": 56.4,
+        "stock_id": "1597"
+      }
+    ],
+    "multifactor_score": [
+      {
+        "name": "啟碁",
+        "rank_no": 4,
+        "score": 102.14,
+        "stock_id": "6285"
+      },
+      {
+        "name": "盟立",
+        "rank_no": 11,
+        "score": 91.45,
+        "stock_id": "2464"
+      },
+      {
+        "name": "是方",
+        "rank_no": 13,
+        "score": 88.73,
+        "stock_id": "6561"
+      },
+      {
+        "name": "鴻海",
+        "rank_no": 14,
+        "score": 87.91,
+        "stock_id": "2317"
+      },
+      {
+        "name": "上銀",
+        "rank_no": 15,
+        "score": 87.81,
+        "stock_id": "2049"
+      },
+      {
+        "name": "研華",
+        "rank_no": 16,
+        "score": 87.68,
+        "stock_id": "2395"
+      },
+      {
+        "name": "研揚",
+        "rank_no": 17,
+        "score": 86.62,
+        "stock_id": "6579"
+      },
+      {
+        "name": "德昌",
+        "rank_no": 19,
+        "score": 86.56,
+        "stock_id": "5511"
+      },
+      {
+        "name": "中磊",
+        "rank_no": 20,
+        "score": 86.35,
+        "stock_id": "5388"
+      }
+    ]
+  },
+  "ranking_labels": {
+    "big_holder_increase": "大戶增持 + 法人買超",
+    "momentum_inst_buy": "動能 + 法人買超",
+    "multifactor_score": "多因子綜合分"
+  },
+  "signals": {
+    "big_holder": [
+      {
+        "name": "廣積",
+        "stock_id": "8050",
+        "value": 0.73
+      },
+      {
+        "name": "聚陽",
+        "stock_id": "1477",
+        "value": 1.48
+      },
+      {
+        "name": "盟立",
+        "stock_id": "2464",
+        "value": 0.81
+      },
+      {
+        "name": "上銀",
+        "stock_id": "2049",
+        "value": 0.77
+      },
+      {
+        "name": "時碩工業",
+        "stock_id": "4566",
+        "value": 1.45
+      },
+      {
+        "name": "友通",
+        "stock_id": "2397",
+        "value": 1.05
+      },
+      {
+        "name": "全球傳動",
+        "stock_id": "4540",
+        "value": 1.15
+      },
+      {
+        "name": "岱稜",
+        "stock_id": "3303",
+        "value": 1.1
+      },
+      {
+        "name": "信立",
+        "stock_id": "4303",
+        "value": 0.35
+      },
+      {
+        "name": "同亨",
+        "stock_id": "5490",
+        "value": 2.42
+      }
+    ],
+    "branch_streak": [],
+    "day_trader": [],
+    "margin_down": [
+      {
+        "name": "啟碁",
+        "stock_id": "6285",
+        "value": -3
+      },
+      {
+        "name": "鴻海",
+        "stock_id": "2317",
+        "value": -2
+      },
+      {
+        "name": "研華",
+        "stock_id": "2395",
+        "value": -3
+      },
+      {
+        "name": "研揚",
+        "stock_id": "6579",
+        "value": -2
+      },
+      {
+        "name": "大山",
+        "stock_id": "1615",
+        "value": -3
+      },
+      {
+        "name": "艾訊",
+        "stock_id": "3088",
+        "value": -2
+      },
+      {
+        "name": "精誠",
+        "stock_id": "6214",
+        "value": -3
+      },
+      {
+        "name": "威剛",
+        "stock_id": "3260",
+        "value": -2
+      },
+      {
+        "name": "茂綸",
+        "stock_id": "6227",
+        "value": -3
+      },
+      {
+        "name": "神數",
+        "stock_id": "7821",
+        "value": -4
+      }
+    ],
+    "margin_up": [
+      {
+        "name": "陽明",
+        "stock_id": "2609",
+        "value": 3
+      },
+      {
+        "name": "盟立",
+        "stock_id": "2464",
+        "value": 3
+      },
+      {
+        "name": "豐祥-KY",
+        "stock_id": "5288",
+        "value": 3
+      },
+      {
+        "name": "上銀",
+        "stock_id": "2049",
+        "value": 3
+      },
+      {
+        "name": "德昌",
+        "stock_id": "5511",
+        "value": 2
+      },
+      {
+        "name": "友通",
+        "stock_id": "2397",
+        "value": 2
+      },
+      {
+        "name": "全球傳動",
+        "stock_id": "4540",
+        "value": 2
+      },
+      {
+        "name": "岱稜",
+        "stock_id": "3303",
+        "value": 2
+      },
+      {
+        "name": "信立",
+        "stock_id": "4303",
+        "value": 2
+      },
+      {
+        "name": "鈺緯",
+        "stock_id": "4153",
+        "value": 2
+      }
+    ]
+  },
+  "snapshot_dates": [
+    "2026-12-18",
+    "2026-12-17"
+  ],
+  "state": "ready"
+}
