@@ -1,0 +1,631 @@
+{
+  "clusters": [
+    {
+      "name": "通信網路業",
+      "peers": [
+        {
+          "chg_1d_pct": 0.29,
+          "multifactor_score": 79.32,
+          "name": "中華電",
+          "stock_id": "2412"
+        },
+        {
+          "chg_1d_pct": 0.61,
+          "multifactor_score": 75.99,
+          "name": "互動",
+          "stock_id": "6486"
+        },
+        {
+          "chg_1d_pct": 0.52,
+          "multifactor_score": 75.81,
+          "name": "是方",
+          "stock_id": "6561"
+        },
+        {
+          "chg_1d_pct": -2.15,
+          "multifactor_score": 59.06,
+          "name": "合勤控",
+          "stock_id": "3704"
+        },
+        {
+          "chg_1d_pct": 4.42,
+          "multifactor_score": 58.24,
+          "name": "瑞祺電通",
+          "stock_id": "6416"
+        },
+        {
+          "chg_1d_pct": -9.94,
+          "multifactor_score": 57.95,
+          "name": "普萊德",
+          "stock_id": "6263"
+        },
+        {
+          "chg_1d_pct": 0.24,
+          "multifactor_score": 56.14,
+          "name": "璟德",
+          "stock_id": "3152"
+        },
+        {
+          "chg_1d_pct": 9.61,
+          "multifactor_score": 55.41,
+          "name": "台林",
+          "stock_id": "5353"
+        }
+      ],
+      "spike_members": [
+        {
+          "chg_1d_pct": 9.96,
+          "foreign_net_lot": -471.27,
+          "industry": "通信網路業",
+          "latest_volume_lot": 10582.0,
+          "multifactor_score": 49.13,
+          "name": "東典光電",
+          "stock_id": "6588",
+          "sub_industry": "",
+          "trust_net_lot": 0.0,
+          "volume_ratio_1d": 5.64
+        },
+        {
+          "chg_1d_pct": 0.0,
+          "foreign_net_lot": 646.14,
+          "industry": "通信網路業",
+          "latest_volume_lot": 16781.86,
+          "multifactor_score": 93.98,
+          "name": "智易",
+          "stock_id": "3596",
+          "sub_industry": "",
+          "trust_net_lot": 1050.0,
+          "volume_ratio_1d": 4.09
+        },
+        {
+          "chg_1d_pct": -5.72,
+          "foreign_net_lot": -316.31,
+          "industry": "通信網路業",
+          "latest_volume_lot": 3400.06,
+          "multifactor_score": -14.48,
+          "name": "海華",
+          "stock_id": "3694",
+          "sub_industry": "",
+          "trust_net_lot": 0.0,
+          "volume_ratio_1d": 3.37
+        },
+        {
+          "chg_1d_pct": 0.0,
+          "foreign_net_lot": 13.66,
+          "industry": "通信網路業",
+          "latest_volume_lot": 2053.0,
+          "multifactor_score": 62.38,
+          "name": "神準",
+          "stock_id": "3558",
+          "sub_industry": "",
+          "trust_net_lot": 0.0,
+          "volume_ratio_1d": 3.1
+        }
+      ]
+    },
+    {
+      "name": "半導體業",
+      "peers": [
+        {
+          "chg_1d_pct": 2.06,
+          "multifactor_score": 89.17,
+          "name": "創見",
+          "stock_id": "2451"
+        },
+        {
+          "chg_1d_pct": -0.47,
+          "multifactor_score": 85.66,
+          "name": "亞信",
+          "stock_id": "3169"
+        },
+        {
+          "chg_1d_pct": 0.0,
+          "multifactor_score": 71.16,
+          "name": "威剛",
+          "stock_id": "3260"
+        },
+        {
+          "chg_1d_pct": -3.65,
+          "multifactor_score": 64.63,
+          "name": "達發",
+          "stock_id": "6526"
+        },
+        {
+          "chg_1d_pct": 2.09,
+          "multifactor_score": 60.28,
+          "name": "新應材",
+          "stock_id": "4749"
+        },
+        {
+          "chg_1d_pct": -0.97,
+          "multifactor_score": 59.1,
+          "name": "原相",
+          "stock_id": "3227"
+        },
+        {
+          "chg_1d_pct": 2.61,
+          "multifactor_score": 55.55,
+          "name": "翔名",
+          "stock_id": "8091"
+        },
+        {
+          "chg_1d_pct": -0.41,
+          "multifactor_score": 55.1,
+          "name": "京鼎",
+          "stock_id": "3413"
+        }
+      ],
+      "spike_members": [
+        {
+          "chg_1d_pct": -3.75,
+          "foreign_net_lot": 7.7,
+          "industry": "半導體業",
+          "latest_volume_lot": 3190.0,
+          "multifactor_score": 45.96,
+          "name": "億而得",
+          "stock_id": "6423",
+          "sub_industry": "",
+          "trust_net_lot": 0.0,
+          "volume_ratio_1d": 4.61
+        },
+        {
+          "chg_1d_pct": -6.45,
+          "foreign_net_lot": 278.0,
+          "industry": "半導體業",
+          "latest_volume_lot": 2733.09,
+          "multifactor_score": 25.59,
+          "name": "立積",
+          "stock_id": "4968",
+          "sub_industry": "",
+          "trust_net_lot": 0.0,
+          "volume_ratio_1d": 3.03
+        }
+      ]
+    },
+    {
+      "name": "資訊服務業",
+      "peers": [
+        {
+          "chg_1d_pct": 0.61,
+          "multifactor_score": 71.88,
+          "name": "零壹",
+          "stock_id": "3029"
+        },
+        {
+          "chg_1d_pct": 9.66,
+          "multifactor_score": 69.95,
+          "name": "嘉實",
+          "stock_id": "3158"
+        },
+        {
+          "chg_1d_pct": -1.99,
+          "multifactor_score": 66.75,
+          "name": "大綜",
+          "stock_id": "3147"
+        },
+        {
+          "chg_1d_pct": -1.4,
+          "multifactor_score": 64.77,
+          "name": "系微",
+          "stock_id": "6231"
+        },
+        {
+          "chg_1d_pct": 9.9,
+          "multifactor_score": 61.16,
+          "name": "海柏特",
+          "stock_id": "6884"
+        },
+        {
+          "chg_1d_pct": 1.26,
+          "multifactor_score": 59.17,
+          "name": "緯致",
+          "stock_id": "4953"
+        },
+        {
+          "chg_1d_pct": -7.03,
+          "multifactor_score": 57.08,
+          "name": "關貿",
+          "stock_id": "6183"
+        },
+        {
+          "chg_1d_pct": -1.85,
+          "multifactor_score": 54.49,
+          "name": "大塚",
+          "stock_id": "3570"
+        }
+      ],
+      "spike_members": [
+        {
+          "chg_1d_pct": 0.21,
+          "foreign_net_lot": -656.48,
+          "industry": "資訊服務業",
+          "latest_volume_lot": 7982.37,
+          "multifactor_score": 59.57,
+          "name": "精誠",
+          "stock_id": "6214",
+          "sub_industry": "",
+          "trust_net_lot": 545.0,
+          "volume_ratio_1d": 4.31
+        },
+        {
+          "chg_1d_pct": -6.09,
+          "foreign_net_lot": -108.41,
+          "industry": "資訊服務業",
+          "latest_volume_lot": 4570.0,
+          "multifactor_score": 41.18,
+          "name": "叡揚",
+          "stock_id": "6752",
+          "sub_industry": "",
+          "trust_net_lot": 0.0,
+          "volume_ratio_1d": 3.14
+        }
+      ]
+    }
+  ],
+  "days": 20,
+  "prev_date": "2026-12-23",
+  "state": "ready",
+  "strong_sectors": [
+    {
+      "avg_chg_1d_pct": 6.75,
+      "avg_multifactor": 23.96,
+      "industry": "電子零組件業",
+      "inst_net_lot": 281,
+      "is_sub": true,
+      "member_count": 5,
+      "name": "散熱",
+      "up_count": 5,
+      "up_ratio_pct": 100.0
+    },
+    {
+      "avg_chg_1d_pct": 4.05,
+      "avg_multifactor": 10.83,
+      "industry": "91",
+      "inst_net_lot": 2438,
+      "is_sub": false,
+      "member_count": 3,
+      "name": "91",
+      "up_count": 2,
+      "up_ratio_pct": 66.7
+    },
+    {
+      "avg_chg_1d_pct": 3.93,
+      "avg_multifactor": 1.38,
+      "industry": "電子零組件業",
+      "inst_net_lot": -3053,
+      "is_sub": true,
+      "member_count": 10,
+      "name": "PCB",
+      "up_count": 10,
+      "up_ratio_pct": 100.0
+    },
+    {
+      "avg_chg_1d_pct": 2.65,
+      "avg_multifactor": -17.88,
+      "industry": "半導體業",
+      "inst_net_lot": 258,
+      "is_sub": true,
+      "member_count": 4,
+      "name": "半導體設備",
+      "up_count": 4,
+      "up_ratio_pct": 100.0
+    },
+    {
+      "avg_chg_1d_pct": 2.59,
+      "avg_multifactor": 15.83,
+      "industry": "數位雲端",
+      "inst_net_lot": -352,
+      "is_sub": false,
+      "member_count": 52,
+      "name": "數位雲端",
+      "up_count": 30,
+      "up_ratio_pct": 57.7
+    },
+    {
+      "avg_chg_1d_pct": 2.4,
+      "avg_multifactor": 11.71,
+      "industry": "電腦及週邊設備業",
+      "inst_net_lot": 311,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "電源供應器",
+      "up_count": 2,
+      "up_ratio_pct": 66.7
+    },
+    {
+      "avg_chg_1d_pct": 2.38,
+      "avg_multifactor": 50.92,
+      "industry": "通信網路業",
+      "inst_net_lot": 2490,
+      "is_sub": true,
+      "member_count": 6,
+      "name": "網通設備",
+      "up_count": 4,
+      "up_ratio_pct": 66.7
+    },
+    {
+      "avg_chg_1d_pct": 1.89,
+      "avg_multifactor": -20.52,
+      "industry": "橡膠工業",
+      "inst_net_lot": 7797,
+      "is_sub": false,
+      "member_count": 11,
+      "name": "橡膠工業",
+      "up_count": 9,
+      "up_ratio_pct": 81.8
+    }
+  ],
+  "trade_date": "2026-12-24",
+  "volume_spikes": [
+    {
+      "chg_1d_pct": -2.14,
+      "foreign_net_lot": -30.29,
+      "industry": "數位雲端",
+      "latest_volume_lot": 5847.0,
+      "multifactor_score": 23.31,
+      "name": "碩網",
+      "stock_id": "7547",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 10.16
+    },
+    {
+      "chg_1d_pct": 9.96,
+      "foreign_net_lot": -471.27,
+      "industry": "通信網路業",
+      "latest_volume_lot": 10582.0,
+      "multifactor_score": 49.13,
+      "name": "東典光電",
+      "stock_id": "6588",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 5.64
+    },
+    {
+      "chg_1d_pct": 7.35,
+      "foreign_net_lot": 3041.09,
+      "industry": "通信網路業",
+      "latest_volume_lot": 77545.37,
+      "multifactor_score": 113.33,
+      "name": "中磊",
+      "stock_id": "5388",
+      "sub_industry": "網通設備",
+      "trust_net_lot": 230.0,
+      "volume_ratio_1d": 5.61
+    },
+    {
+      "chg_1d_pct": 1.01,
+      "foreign_net_lot": 782.79,
+      "industry": "鋼鐵工業",
+      "latest_volume_lot": 4161.66,
+      "multifactor_score": -0.71,
+      "name": "豐興",
+      "stock_id": "2015",
+      "sub_industry": "",
+      "trust_net_lot": -759.0,
+      "volume_ratio_1d": 4.71
+    },
+    {
+      "chg_1d_pct": -3.75,
+      "foreign_net_lot": 7.7,
+      "industry": "半導體業",
+      "latest_volume_lot": 3190.0,
+      "multifactor_score": 45.96,
+      "name": "億而得",
+      "stock_id": "6423",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 4.61
+    },
+    {
+      "chg_1d_pct": 9.92,
+      "foreign_net_lot": 132.31,
+      "industry": "電腦及週邊設備業",
+      "latest_volume_lot": 2175.0,
+      "multifactor_score": 98.34,
+      "name": "宸曜",
+      "stock_id": "6922",
+      "sub_industry": "",
+      "trust_net_lot": 77.0,
+      "volume_ratio_1d": 4.58
+    },
+    {
+      "chg_1d_pct": 0.21,
+      "foreign_net_lot": -656.48,
+      "industry": "資訊服務業",
+      "latest_volume_lot": 7982.37,
+      "multifactor_score": 59.57,
+      "name": "精誠",
+      "stock_id": "6214",
+      "sub_industry": "",
+      "trust_net_lot": 545.0,
+      "volume_ratio_1d": 4.31
+    },
+    {
+      "chg_1d_pct": 0.0,
+      "foreign_net_lot": 646.14,
+      "industry": "通信網路業",
+      "latest_volume_lot": 16781.86,
+      "multifactor_score": 93.98,
+      "name": "智易",
+      "stock_id": "3596",
+      "sub_industry": "",
+      "trust_net_lot": 1050.0,
+      "volume_ratio_1d": 4.09
+    },
+    {
+      "chg_1d_pct": -3.02,
+      "foreign_net_lot": 139.91,
+      "industry": "電機機械",
+      "latest_volume_lot": 6938.0,
+      "multifactor_score": 53.67,
+      "name": "健椿",
+      "stock_id": "4561",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.84
+    },
+    {
+      "chg_1d_pct": 8.12,
+      "foreign_net_lot": 8820.85,
+      "industry": "橡膠工業",
+      "latest_volume_lot": 49571.93,
+      "multifactor_score": 23.42,
+      "name": "正新",
+      "stock_id": "2105",
+      "sub_industry": "",
+      "trust_net_lot": -1017.0,
+      "volume_ratio_1d": 3.54
+    },
+    {
+      "chg_1d_pct": -1.75,
+      "foreign_net_lot": 394.7,
+      "industry": "電子零組件業",
+      "latest_volume_lot": 6142.73,
+      "multifactor_score": 95.38,
+      "name": "信邦",
+      "stock_id": "3023",
+      "sub_industry": "連接器",
+      "trust_net_lot": -473.0,
+      "volume_ratio_1d": 3.42
+    },
+    {
+      "chg_1d_pct": -5.72,
+      "foreign_net_lot": -316.31,
+      "industry": "通信網路業",
+      "latest_volume_lot": 3400.06,
+      "multifactor_score": -14.48,
+      "name": "海華",
+      "stock_id": "3694",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.37
+    },
+    {
+      "chg_1d_pct": -6.09,
+      "foreign_net_lot": -108.41,
+      "industry": "資訊服務業",
+      "latest_volume_lot": 4570.0,
+      "multifactor_score": 41.18,
+      "name": "叡揚",
+      "stock_id": "6752",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.14
+    },
+    {
+      "chg_1d_pct": 0.0,
+      "foreign_net_lot": 13.66,
+      "industry": "通信網路業",
+      "latest_volume_lot": 2053.0,
+      "multifactor_score": 62.38,
+      "name": "神準",
+      "stock_id": "3558",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.1
+    },
+    {
+      "chg_1d_pct": -6.45,
+      "foreign_net_lot": 278.0,
+      "industry": "半導體業",
+      "latest_volume_lot": 2733.09,
+      "multifactor_score": 25.59,
+      "name": "立積",
+      "stock_id": "4968",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.03
+    }
+  ],
+  "weak_sectors": [
+    {
+      "avg_chg_1d_pct": -3.93,
+      "avg_multifactor": -1.81,
+      "industry": "綠能環保",
+      "inst_net_lot": -693,
+      "is_sub": false,
+      "member_count": 72,
+      "name": "綠能環保",
+      "up_count": 38,
+      "up_ratio_pct": 52.8
+    },
+    {
+      "avg_chg_1d_pct": -3.0,
+      "avg_multifactor": 13.7,
+      "industry": "運動休閒",
+      "inst_net_lot": -1343,
+      "is_sub": false,
+      "member_count": 29,
+      "name": "運動休閒",
+      "up_count": 11,
+      "up_ratio_pct": 37.9
+    },
+    {
+      "avg_chg_1d_pct": -1.51,
+      "avg_multifactor": 16.5,
+      "industry": "鋼鐵工業",
+      "inst_net_lot": 1217,
+      "is_sub": false,
+      "member_count": 48,
+      "name": "鋼鐵工業",
+      "up_count": 30,
+      "up_ratio_pct": 62.5
+    },
+    {
+      "avg_chg_1d_pct": -1.24,
+      "avg_multifactor": 9.6,
+      "industry": "半導體業",
+      "inst_net_lot": -10316,
+      "is_sub": true,
+      "member_count": 4,
+      "name": "記憶體",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -1.22,
+      "avg_multifactor": 7.4,
+      "industry": "其他業",
+      "inst_net_lot": 2019,
+      "is_sub": false,
+      "member_count": 109,
+      "name": "其他業",
+      "up_count": 58,
+      "up_ratio_pct": 53.2
+    },
+    {
+      "avg_chg_1d_pct": -1.19,
+      "avg_multifactor": 15.33,
+      "industry": "半導體業",
+      "inst_net_lot": 641,
+      "is_sub": true,
+      "member_count": 5,
+      "name": "IC設計",
+      "up_count": 1,
+      "up_ratio_pct": 20.0
+    },
+    {
+      "avg_chg_1d_pct": -1.13,
+      "avg_multifactor": -7.78,
+      "industry": "航運業",
+      "inst_net_lot": -1103,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "軍工航太",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -0.95,
+      "avg_multifactor": -16.48,
+      "industry": "光電業",
+      "inst_net_lot": 467,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "面板",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    }
+  ]
+}

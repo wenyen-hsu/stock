@@ -1,0 +1,213 @@
+{
+  "clusters": [],
+  "days": 5,
+  "prev_date": "2026-12-23",
+  "state": "ready",
+  "strong_sectors": [
+    {
+      "avg_chg_1d_pct": 6.75,
+      "avg_multifactor": 23.63,
+      "industry": "電子零組件業",
+      "inst_net_lot": 281,
+      "is_sub": true,
+      "member_count": 5,
+      "name": "散熱",
+      "up_count": 5,
+      "up_ratio_pct": 100.0
+    },
+    {
+      "avg_chg_1d_pct": 4.05,
+      "avg_multifactor": 21.41,
+      "industry": "91",
+      "inst_net_lot": 2438,
+      "is_sub": false,
+      "member_count": 3,
+      "name": "91",
+      "up_count": 2,
+      "up_ratio_pct": 66.7
+    },
+    {
+      "avg_chg_1d_pct": 3.93,
+      "avg_multifactor": 3.88,
+      "industry": "電子零組件業",
+      "inst_net_lot": -3053,
+      "is_sub": true,
+      "member_count": 10,
+      "name": "PCB",
+      "up_count": 10,
+      "up_ratio_pct": 100.0
+    },
+    {
+      "avg_chg_1d_pct": 2.65,
+      "avg_multifactor": -17.97,
+      "industry": "半導體業",
+      "inst_net_lot": 258,
+      "is_sub": true,
+      "member_count": 4,
+      "name": "半導體設備",
+      "up_count": 4,
+      "up_ratio_pct": 100.0
+    },
+    {
+      "avg_chg_1d_pct": 2.59,
+      "avg_multifactor": 14.72,
+      "industry": "數位雲端",
+      "inst_net_lot": -352,
+      "is_sub": false,
+      "member_count": 52,
+      "name": "數位雲端",
+      "up_count": 30,
+      "up_ratio_pct": 57.7
+    },
+    {
+      "avg_chg_1d_pct": 2.4,
+      "avg_multifactor": 16.89,
+      "industry": "電腦及週邊設備業",
+      "inst_net_lot": 311,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "電源供應器",
+      "up_count": 2,
+      "up_ratio_pct": 66.7
+    },
+    {
+      "avg_chg_1d_pct": 2.38,
+      "avg_multifactor": 41.32,
+      "industry": "通信網路業",
+      "inst_net_lot": 2490,
+      "is_sub": true,
+      "member_count": 6,
+      "name": "網通設備",
+      "up_count": 4,
+      "up_ratio_pct": 66.7
+    },
+    {
+      "avg_chg_1d_pct": 1.89,
+      "avg_multifactor": -6.15,
+      "industry": "橡膠工業",
+      "inst_net_lot": 7797,
+      "is_sub": false,
+      "member_count": 11,
+      "name": "橡膠工業",
+      "up_count": 9,
+      "up_ratio_pct": 81.8
+    }
+  ],
+  "trade_date": "2026-12-24",
+  "volume_spikes": [
+    {
+      "chg_1d_pct": 9.61,
+      "foreign_net_lot": 88.16,
+      "industry": "通信網路業",
+      "latest_volume_lot": 5789.0,
+      "multifactor_score": 64.41,
+      "name": "台林",
+      "stock_id": "5353",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.37
+    },
+    {
+      "chg_1d_pct": -2.14,
+      "foreign_net_lot": -30.29,
+      "industry": "數位雲端",
+      "latest_volume_lot": 5847.0,
+      "multifactor_score": 21.39,
+      "name": "碩網",
+      "stock_id": "7547",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.08
+    }
+  ],
+  "weak_sectors": [
+    {
+      "avg_chg_1d_pct": -3.93,
+      "avg_multifactor": 8.13,
+      "industry": "綠能環保",
+      "inst_net_lot": -693,
+      "is_sub": false,
+      "member_count": 72,
+      "name": "綠能環保",
+      "up_count": 38,
+      "up_ratio_pct": 52.8
+    },
+    {
+      "avg_chg_1d_pct": -3.0,
+      "avg_multifactor": 14.9,
+      "industry": "運動休閒",
+      "inst_net_lot": -1343,
+      "is_sub": false,
+      "member_count": 29,
+      "name": "運動休閒",
+      "up_count": 11,
+      "up_ratio_pct": 37.9
+    },
+    {
+      "avg_chg_1d_pct": -1.51,
+      "avg_multifactor": 29.55,
+      "industry": "鋼鐵工業",
+      "inst_net_lot": 1217,
+      "is_sub": false,
+      "member_count": 48,
+      "name": "鋼鐵工業",
+      "up_count": 30,
+      "up_ratio_pct": 62.5
+    },
+    {
+      "avg_chg_1d_pct": -1.24,
+      "avg_multifactor": 10.18,
+      "industry": "半導體業",
+      "inst_net_lot": -10316,
+      "is_sub": true,
+      "member_count": 4,
+      "name": "記憶體",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -1.22,
+      "avg_multifactor": 13.85,
+      "industry": "其他業",
+      "inst_net_lot": 2019,
+      "is_sub": false,
+      "member_count": 109,
+      "name": "其他業",
+      "up_count": 58,
+      "up_ratio_pct": 53.2
+    },
+    {
+      "avg_chg_1d_pct": -1.19,
+      "avg_multifactor": 16.42,
+      "industry": "半導體業",
+      "inst_net_lot": 641,
+      "is_sub": true,
+      "member_count": 5,
+      "name": "IC設計",
+      "up_count": 1,
+      "up_ratio_pct": 20.0
+    },
+    {
+      "avg_chg_1d_pct": -1.13,
+      "avg_multifactor": -7.74,
+      "industry": "航運業",
+      "inst_net_lot": -1103,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "軍工航太",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -0.95,
+      "avg_multifactor": -3.69,
+      "industry": "光電業",
+      "inst_net_lot": 467,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "面板",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    }
+  ]
+}

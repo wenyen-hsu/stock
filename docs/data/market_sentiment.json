@@ -1,0 +1,24 @@
+{
+  "label": "偏空",
+  "latest_close": 38040.02,
+  "latest_date": "2026-12-24",
+  "ma20": 38930.89,
+  "ma5": 38387.34,
+  "ma60": 42644.99,
+  "parts": {
+    "dealer_hedge": -1.61,
+    "foreign_futures": -16.85,
+    "futures_trade": 1.41,
+    "index_trend": -12.0,
+    "market_margin": 0.0,
+    "trust_futures": 5.47
+  },
+  "reasons": [
+    "指數跌破 MA20",
+    "中期趨勢偏空",
+    "外資期貨淨部位偏空"
+  ],
+  "risk_multiplier": 0.75,
+  "score": 26.42,
+  "updated_at": "2026-12-25 21:10:07"
+}
