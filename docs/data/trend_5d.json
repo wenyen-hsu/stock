@@ -1,0 +1,273 @@
+{
+  "clusters": [],
+  "days": 5,
+  "prev_date": "2026-12-30",
+  "state": "ready",
+  "strong_sectors": [
+    {
+      "avg_chg_1d_pct": 7.42,
+      "avg_multifactor": 23.13,
+      "industry": "航運業",
+      "inst_net_lot": 7040,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "軍工航太",
+      "up_count": 3,
+      "up_ratio_pct": 100.0
+    },
+    {
+      "avg_chg_1d_pct": 4.98,
+      "avg_multifactor": 45.19,
+      "industry": "通信網路業",
+      "inst_net_lot": 10106,
+      "is_sub": true,
+      "member_count": 6,
+      "name": "網通設備",
+      "up_count": 6,
+      "up_ratio_pct": 100.0
+    },
+    {
+      "avg_chg_1d_pct": 2.58,
+      "avg_multifactor": 25.01,
+      "industry": "資訊服務業",
+      "inst_net_lot": 126,
+      "is_sub": false,
+      "member_count": 60,
+      "name": "資訊服務業",
+      "up_count": 44,
+      "up_ratio_pct": 73.3
+    },
+    {
+      "avg_chg_1d_pct": 2.45,
+      "avg_multifactor": 12.79,
+      "industry": "電器電纜",
+      "inst_net_lot": 500,
+      "is_sub": false,
+      "member_count": 17,
+      "name": "電器電纜",
+      "up_count": 16,
+      "up_ratio_pct": 94.1
+    },
+    {
+      "avg_chg_1d_pct": 2.11,
+      "avg_multifactor": 10.62,
+      "industry": "數位雲端",
+      "inst_net_lot": 1277,
+      "is_sub": false,
+      "member_count": 54,
+      "name": "數位雲端",
+      "up_count": 34,
+      "up_ratio_pct": 63.0
+    },
+    {
+      "avg_chg_1d_pct": 1.68,
+      "avg_multifactor": 6.97,
+      "industry": "電腦及週邊設備業",
+      "inst_net_lot": -961,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "電源供應器",
+      "up_count": 3,
+      "up_ratio_pct": 100.0
+    },
+    {
+      "avg_chg_1d_pct": 1.31,
+      "avg_multifactor": 10.3,
+      "industry": "半導體業",
+      "inst_net_lot": 357,
+      "is_sub": true,
+      "member_count": 5,
+      "name": "IC設計",
+      "up_count": 4,
+      "up_ratio_pct": 80.0
+    },
+    {
+      "avg_chg_1d_pct": 1.29,
+      "avg_multifactor": 15.96,
+      "industry": "其他電子業",
+      "inst_net_lot": 6230,
+      "is_sub": false,
+      "member_count": 105,
+      "name": "其他電子業",
+      "up_count": 69,
+      "up_ratio_pct": 65.7
+    }
+  ],
+  "trade_date": "2026-12-31",
+  "volume_spikes": [
+    {
+      "chg_1d_pct": 5.17,
+      "foreign_net_lot": 144.03,
+      "industry": "電器電纜",
+      "latest_volume_lot": 8391.77,
+      "multifactor_score": 38.61,
+      "name": "大亞",
+      "stock_id": "1609",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.55
+    },
+    {
+      "chg_1d_pct": 6.73,
+      "foreign_net_lot": 3794.57,
+      "industry": "半導體業",
+      "latest_volume_lot": 23161.32,
+      "multifactor_score": 64.18,
+      "name": "聯陽",
+      "stock_id": "3014",
+      "sub_industry": "",
+      "trust_net_lot": 7.5,
+      "volume_ratio_1d": 3.44
+    },
+    {
+      "chg_1d_pct": -1.32,
+      "foreign_net_lot": -19674.18,
+      "industry": "其他業",
+      "latest_volume_lot": 38080.68,
+      "multifactor_score": 30.5,
+      "name": "潤泰新",
+      "stock_id": "9945",
+      "sub_industry": "",
+      "trust_net_lot": 21000.0,
+      "volume_ratio_1d": 3.38
+    },
+    {
+      "chg_1d_pct": 17.81,
+      "foreign_net_lot": 0.0,
+      "industry": "生技醫療業",
+      "latest_volume_lot": 192.8,
+      "multifactor_score": 28.84,
+      "name": "捷立康",
+      "stock_id": "7686",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.33
+    },
+    {
+      "chg_1d_pct": 9.89,
+      "foreign_net_lot": -1589.93,
+      "industry": "資訊服務業",
+      "latest_volume_lot": 16471.62,
+      "multifactor_score": 56.53,
+      "name": "敦陽科",
+      "stock_id": "2480",
+      "sub_industry": "",
+      "trust_net_lot": 735.0,
+      "volume_ratio_1d": 3.25
+    },
+    {
+      "chg_1d_pct": -0.87,
+      "foreign_net_lot": 40817.65,
+      "industry": "金融保險業",
+      "latest_volume_lot": 100233.71,
+      "multifactor_score": -0.87,
+      "name": "彰銀",
+      "stock_id": "2801",
+      "sub_industry": "",
+      "trust_net_lot": -68703.0,
+      "volume_ratio_1d": 3.25
+    },
+    {
+      "chg_1d_pct": 7.55,
+      "foreign_net_lot": 303.09,
+      "industry": "電腦及週邊設備業",
+      "latest_volume_lot": 1566.0,
+      "multifactor_score": 86.58,
+      "name": "聰泰",
+      "stock_id": "5474",
+      "sub_industry": "",
+      "trust_net_lot": 0.0,
+      "volume_ratio_1d": 3.1
+    }
+  ],
+  "weak_sectors": [
+    {
+      "avg_chg_1d_pct": -6.59,
+      "avg_multifactor": 11.03,
+      "industry": "運動休閒",
+      "inst_net_lot": -2151,
+      "is_sub": false,
+      "member_count": 28,
+      "name": "運動休閒",
+      "up_count": 13,
+      "up_ratio_pct": 46.4
+    },
+    {
+      "avg_chg_1d_pct": -2.91,
+      "avg_multifactor": 17.61,
+      "industry": "半導體業",
+      "inst_net_lot": -12710,
+      "is_sub": true,
+      "member_count": 4,
+      "name": "記憶體",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -2.65,
+      "avg_multifactor": 15.54,
+      "industry": "食品工業",
+      "inst_net_lot": 1565,
+      "is_sub": false,
+      "member_count": 35,
+      "name": "食品工業",
+      "up_count": 20,
+      "up_ratio_pct": 57.1
+    },
+    {
+      "avg_chg_1d_pct": -2.6,
+      "avg_multifactor": 10.37,
+      "industry": "綠能環保",
+      "inst_net_lot": -1004,
+      "is_sub": false,
+      "member_count": 76,
+      "name": "綠能環保",
+      "up_count": 38,
+      "up_ratio_pct": 50.0
+    },
+    {
+      "avg_chg_1d_pct": -1.69,
+      "avg_multifactor": -2.78,
+      "industry": "光電業",
+      "inst_net_lot": -13678,
+      "is_sub": true,
+      "member_count": 3,
+      "name": "面板",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -1.65,
+      "avg_multifactor": 20.75,
+      "industry": "電子零組件業",
+      "inst_net_lot": -2220,
+      "is_sub": true,
+      "member_count": 5,
+      "name": "散熱",
+      "up_count": 1,
+      "up_ratio_pct": 20.0
+    },
+    {
+      "avg_chg_1d_pct": -1.61,
+      "avg_multifactor": 24.39,
+      "industry": "電子零組件業",
+      "inst_net_lot": -879,
+      "is_sub": true,
+      "member_count": 5,
+      "name": "被動元件",
+      "up_count": 0,
+      "up_ratio_pct": 0.0
+    },
+    {
+      "avg_chg_1d_pct": -1.25,
+      "avg_multifactor": 4.41,
+      "industry": "觀光餐旅",
+      "inst_net_lot": 69,
+      "is_sub": false,
+      "member_count": 53,
+      "name": "觀光餐旅",
+      "up_count": 27,
+      "up_ratio_pct": 50.9
+    }
+  ]
+}

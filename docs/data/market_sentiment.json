@@ -1,0 +1,26 @@
+{
+  "label": "中性偏空",
+  "latest_close": 38835.27,
+  "latest_date": "2026-12-31",
+  "ma20": 38497.7,
+  "ma5": 38519.2,
+  "ma60": 42014.23,
+  "parts": {
+    "dealer_hedge": -1.79,
+    "foreign_futures": -17.6,
+    "futures_trade": -3.67,
+    "index_trend": 5.0,
+    "market_margin": -0.32,
+    "trust_futures": 5.56
+  },
+  "reasons": [
+    "指數站上 MA20",
+    "外資期貨淨部位偏空",
+    "外資近 5 日期貨交易偏空",
+    "指數上漲但融資增加，追價風險上升",
+    "融券增加但指數未弱，短線有軋空壓力"
+  ],
+  "risk_multiplier": 0.85,
+  "score": 37.18,
+  "updated_at": "2027-01-01 22:36:07"
+}
